@@ -1,0 +1,173 @@
+/* Config Padrão */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(180deg, #FF0000 0%, #DFF1F1 90%);
+}
+
+/* App */
+#main-container {
+    border-radius: 1rem;
+    background: linear-gradient(180deg, #F5F5F5 0%, #DFF1F1 90%);
+
+    width: 300px;
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px;
+    text-align: center;
+
+    box-shadow: 0px 1px 3px #8383835c;
+}
+
+#app-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+    gap: 50px;
+}
+
+/* Título */
+
+#app-title-container {
+    font-family: "Gantari", sans-serif;
+    color: #FF0000;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#app-title-container h2 {
+    text-shadow: 1px 1px 3px #8383835c;
+}
+
+#app-title-container p {
+    font-style: italic;
+    color: #BBD5DA;
+    font-size: 12px;
+}
+
+/* Form */
+
+#app-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#weight-container label {
+    font-family: "Gantari", sans-serif;
+}
+
+#weight-container input {
+    border: none;
+    border-radius: 1rem;
+    padding: 10px;
+    margin-top: 5px;
+
+    cursor: pointer;
+    box-shadow: inset 0px 0px 3px 1px #8383835c;
+    outline: none;
+}
+
+#height-container label {
+    font-family: "Gantari", sans-serif;
+}
+
+#height-container input {
+    border: none;
+    border-radius: 1rem;
+    padding: 10px;
+    margin-top: 5px;
+
+    cursor: pointer;
+    box-shadow: inset 0px 0px 3px 1px #8383835c;
+    outline: none;
+}
+
+/* Retângulo */
+
+
+
+/* Botões */
+
+#app-footer button {
+    border: none;
+    border-radius: 1rem;
+    padding: 5px 10px;
+    box-shadow: 1px 1px 3px #8383835c;
+
+    font-family: "Gantari", sans-serif;
+    text-transform: uppercase;
+    color: #DFF1F1;
+
+    background-color: #FF0000;
+
+
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+#app-footer button:hover {
+    border: none;
+    border-radius: 1rem;
+    padding: 5px 10px;
+    box-shadow: 1px 1px 3px #8383835c;
+
+    font-family: "Gantari", sans-serif;
+    text-transform: uppercase;
+    color: #dff1f1;
+
+    background-color: #ff6969;
+}
+
+/* Resultado */
+
+#result-box {
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    padding: 10px 15px;
+    box-shadow: 0px 1px 3px #8383835c;
+    text-align: left;
+    
+
+    font-family: "Gantari", sans-serif;
+    font-size: 14px;
+
+    margin-bottom: 10px;
+    
+}
+
+#result-imc {
+    color: #555;
+    margin-bottom: 4px;
+}
+
+#result-class {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+#result-info {
+    color: #777;
+    font-size: 12px;
+}

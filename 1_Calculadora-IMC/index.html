@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+
+    <link rel="stylesheet" href="/1_Calculadora-IMC/css/styles.css">
+    <script src="/1_Calculadora-IMC/js/scripts.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gantari:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="main-container">
+        <div id="app-title-container">
+            <h2>Calculadora de IMC</h2>
+            <p>Desenvolvido por Karolyne Cunha</p>
+        </div>
+
+        <form id="app-form">
+            <div id="weight-container">
+                <label for="weight">Digite o seu peso (kg):</label>
+                <input
+                id="weight-input"
+                type="number" 
+                placeholder="Exemplo: 67"
+                step="0.1"
+                min="0"
+                name="weight"
+                autocomplete="off"
+                >
+            </div>
+            <div id="height-container">
+                <label for="height">Digite a sua altura (m):</label>
+                <input
+                id="height-input"
+                type="number" 
+                placeholder="Exemplo: 1,75"
+                step="0.01"
+                min="0"
+                name="height"
+                autocomplete="off"
+                >
+            </div>
+
+            <div id="result-container"> 
+            </div>
+            
+
+        </form>
+        <footer id="app-footer">
+            <button id="execute">Calcular</button>
+            <button id="clean">Limpar</button>
+        </footer>
+    </div> </body>
+</html>
