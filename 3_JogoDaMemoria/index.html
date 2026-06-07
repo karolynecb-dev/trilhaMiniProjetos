@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+
+    <!-- Links -->
+    <link rel="stylesheet" href="/3_JogoDaMemoria/css/styles.css">
+    <script src="/3_JogoDaMemoria/js/scripts.js" defer></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/pixelarticons@latest/css/pixelarticons.min.css">
+
+    <!-- Font Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400..900&family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    
+    <div id="app-container">
+
+        <div id="first-page">
+        <div id="game-title">
+            <div class="title-border">
+            <div class="title-border-inner"></div>
+            <i class="ph ph-star-four"></i>
+            <div class="title-border-inner"></div>
+            </div>
+
+            <h1>Themed Memory Game</h1>
+            <p>desenvolvido por Karolyne Cunha</p>
+
+            <div class="title-border">
+            <div class="title-border-inner"></div>
+            <i class="ph ph-star-four"></i>
+            <div class="title-border-inner"></div>
+            </div>
+        </div>
+
+        <div id="game-warnings">
+            <div id="warning-title">
+                <h3>Regras</h3>
+            </div>
+
+            <div class="warning-container" id="theme-container">
+                <i class="ph ph-arrow-circle-right"></i>
+                <p>Escolha um tema:</p>
+
+                <select name="theme-options" id="theme-options">
+                    <option value="deadbydaylight">Dead By Daylight</option>
+                    <option value="leagueoflegends">League of Legends</option>
+                    <option value="residentevil">Resident Evil</option>
+                    <option value="honkaistarrail">Honkai: Star Rail</option>
+                    <option value="jujutsukaisen">Jujutsu Kaisen</option>
+                    <option value="cyberpunk2077">Cyberpunk 2077</option>
+                </select>
+            </div>
+
+            <div class="warning-container">
+                <i class="ph ph-arrow-circle-right"></i>
+                <p>Você começa com 3 pontos. A cada par errado, é descontado -1 ponto do seu Score. A cada acerto, você ganha 2 pontos.</p>
+            </div>
+
+            <div class="warning-container">
+                <i class="ph ph-arrow-circle-right"></i>
+                <p>Se seu Score zerar, o jogo reinicia automaticamente.</p>
+            </div>
+
+            <div class="warning-container">
+                <i class="ph ph-arrow-circle-right"></i>
+                <p>Após zerar o Score por 3 vezes, você perde.</p>
+            </div>
+        </div>
+
+        <div id="play-btn">
+            <button id="play-button">Play</button>
+        </div>
+    </div>
+
+    <div id="second-page"  class="hidden">
+
+        <div id="header">
+
+        <div id="score-container">
+            <h2>Score</h2>
+            <span>3</span>
+        </div>
+
+        <div id="theme-name">
+            <h3>Tema</h3>
+            <h2>Resident Evil</h2>
+        </div>
+
+        <div id="life-container">
+            <h2>Vidas</h2>
+            <div id="life-row">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M13 22h-2v-2h2v2Zm-2-2H9v-2h2v2Zm4 0h-2v-2h2v2Zm-6-2H7v-2h2v2Zm8 0h-2v-2h2v2ZM7 16H5v-2h2v2Zm12 0h-2v-2h2v2ZM5 14H3v-2h2v2Zm16 0h-2v-2h2v2ZM3 12H1V6h2v6Zm20 0h-2V6h2v6ZM13 8h-2V6h2v2ZM5 6H3V4h2v2Zm6 0H9V4h2v2Zm4 0h-2V4h2v2Zm6 0h-2V4h2v2ZM9 4H5V2h4v2Zm10 0h-4V2h4v2Z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M13 22h-2v-2h2v2Zm-2-2H9v-2h2v2Zm4 0h-2v-2h2v2Zm-6-2H7v-2h2v2Zm8 0h-2v-2h2v2ZM7 16H5v-2h2v2Zm12 0h-2v-2h2v2ZM5 14H3v-2h2v2Zm16 0h-2v-2h2v2ZM3 12H1V6h2v6Zm20 0h-2V6h2v6ZM13 8h-2V6h2v2ZM5 6H3V4h2v2Zm6 0H9V4h2v2Zm4 0h-2V4h2v2Zm6 0h-2V4h2v2ZM9 4H5V2h4v2Zm10 0h-4V2h4v2Z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24"><path d="M13 22h-2v-2h2v2Zm-2-2H9v-2h2v2Zm4 0h-2v-2h2v2Zm-6-2H7v-2h2v2Zm8 0h-2v-2h2v2ZM7 16H5v-2h2v2Zm12 0h-2v-2h2v2ZM5 14H3v-2h2v2Zm16 0h-2v-2h2v2ZM3 12H1V6h2v6Zm20 0h-2V6h2v6ZM13 8h-2V6h2v2ZM5 6H3V4h2v2Zm6 0H9V4h2v2Zm4 0h-2V4h2v2Zm6 0h-2V4h2v2ZM9 4H5V2h4v2Zm10 0h-4V2h4v2Z"/></svg>
+            </div>
+        </div>
+        </div>
+        <div id="game-board">
+        </div>
+    </div>
+    </div>
+</body>
+</html>
