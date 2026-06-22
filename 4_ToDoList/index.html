@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+
+    <!-- Links -->
+    <link rel="stylesheet" href="/4_ToDoList/css/styles.css">
+    <script src="/4_ToDoList/js/scripts.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/akar-icons-fonts"></script>
+
+    <!-- Font Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    
+</head>
+<body>
+
+    <div class="blob blob-purple" id="blob-1"></div>
+    <div class="blob blob-green" id="blob-2"></div>
+
+    <div class="blob blob-purple" id="blob-3"></div>
+    <div class="blob blob-green" id="blob-4"></div>
+
+    <div class="blob blob-purple" id="blob-5"></div>
+    <div class="blob blob-green" id="blob-6"></div>
+
+    <div class="blob blob-purple" id="blob-7"></div>
+    <div class="blob blob-green" id="blob-8"></div>
+
+    <div class="blob blob-purple" id="blob-9"></div>
+    <div class="blob blob-green" id="blob-10"></div>
+
+    <div id="app-container">
+
+        <div id="list-title">
+        <div id="header-main">
+
+            <div id="clipboard-border">
+            <img src="/4_ToDoList/img/clipboard.png" alt="Clipboard">
+            </div>
+    
+            <h1>To-do List</h1>
+            <i class="ai-sun"></i>
+            </div>     
+
+            <p>desenvolvido por Karolyne Cunha</p>
+        </div>
+
+        <div id="list-container">
+
+            <div id="add-border">
+                <input type="text" placeholder="Digite uma nova tarefa...">
+                <button id="add-btn">
+                    <i class="ph ph-plus"></i>
+                    <p>Adicionar</p>
+                </button>
+            </div>
+
+            <div id="info-board">
+                <div id="total-tasks">
+                    <i class="ph ph-clipboard-text"></i>
+                    <p>Total de tarefas: <span>4</span></p>
+                </div>
+
+                <div id="divisor"></div>
+
+                <div id="tasks-done">
+                    <i class="ph ph-check-circle"></i>
+                    <p>Concluídas: <span>2</span></p>
+                </div>
+            </div>
+
+            <div id="tasks-board">
+
+                <div id="no-tasks" class="hidden">
+                    <i class="ph ph-plus"></i>
+                </div>
+
+            </div>
+
+            <div id="footer">
+                <i class="ph ph-heart"></i>
+                <p>Organize suas tarefas de forma simples</p>
+                <i class="ph ph-wave-sine"></i>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
